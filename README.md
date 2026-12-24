@@ -1,16 +1,38 @@
-## Hi there 👋
+# SAINT CRU
 
-<!--
-**btim9613-arch/btim9613-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Independent Developer · AI Systems · Open Source**
 
-Here are some ideas to get you started:
+Building intelligent systems, autonomous agents and practical automation infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About
+
+I’m an independent developer interested in the engineering of AI systems, agent architectures and software that makes technology more useful.
+
+My focus is on building practical systems, experimenting with emerging technologies and turning ideas into working products.
+
+## Current Projects
+
+### Muse
+
+A personal AI agent ecosystem designed around modular tools, controlled execution and human approval.
+
+
+### SDR Connect
+
+Exploring digital solutions and connected services.
+
+
+## Areas of Focus
+
+- AI agent engineering
+- Model Context Protocol (MCP)
+- Python and automation
+- API integrations
+- Linux and developer infrastructure
+- Open-source software
+
+---
+
+**Building systems with purpose.**
