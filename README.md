@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-hero.svg" alt="SAINT CRU — Independent Developer" width="100%">
+  <img src="./assets/profile-hero.svg" alt="SAINT CRU — AI systems, autonomous agents, automation infrastructure" width="100%">
 </div>
 
 <br>
@@ -8,40 +8,34 @@
 
 ## About
 
-Independent developer focused on AI systems, autonomous agents and practical automation infrastructure.
+Independent developer exploring the craft of AI systems: from agent architecture and controlled tool use to automation that works in the real world.
 
-I build modular tools, connect AI to real-world workflows and experiment with the engineering patterns that make emerging technology useful.
-
----
-
-## Active Builds
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/btim9613-arch/muse-mcp-chromebook">Muse</a></h3>
-      <p>A personal AI agent ecosystem built around modular tools, controlled execution and human approval.</p>
-      <p><code>AI Agents</code> · <code>MCP</code> · <code>Python</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/btim9613-arch/sdr-connect-demo">SDR Connect</a></h3>
-      <p>Exploring connected services and practical digital solutions.</p>
-      <p><code>Integration</code> · <code>Linux</code> · <code>Automation</code></p>
-    </td>
-  </tr>
-</table>
+My work brings emerging technology into focus through practical, human-directed software.
 
 ---
 
-## Engineering Stack
+## Selected work
+
+| Project | Studio note |
+| --- | --- |
+| **[Muse](https://github.com/btim9613-arch/muse-mcp-chromebook)** | A personal AI agent ecosystem built with modular tools, human approval and controlled execution. |
+| **[SDR Connect](https://github.com/btim9613-arch/sdr-connect-demo)** | An exploration of connected services and thoughtful digital solutions. |
+
+---
+
+## Practice
+
+<code>AI systems</code> &nbsp; <code>Agent architecture</code> &nbsp; <code>Model Context Protocol</code><br>
+<code>Python &amp; automation</code> &nbsp; <code>API integrations</code> &nbsp; <code>Linux infrastructure</code>
+
+---
+
+## Tools
+
+**Python** · **TypeScript** · **Linux** · **Docker** · Open source
+
+<br>
 
 <div align="center">
-
-![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=67e8f9)
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=67e8f9)
-![Linux](https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=67e8f9)
-![Docker](https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=67e8f9)
-
-**AI agent engineering · Model Context Protocol · API integrations · Developer infrastructure**
-
+  <sub>Building systems with purpose.</sub>
 </div>

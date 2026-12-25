@@ -16,6 +16,11 @@
       <stop offset=".48" stop-color="#fff" stop-opacity=".62"/>
       <stop offset="1" stop-color="#fff" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".105"/>
+      <stop offset=".52" stop-color="#fff" stop-opacity=".045"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".025"/>
+    </linearGradient>
     <linearGradient id="sculpture" x1="0" y1="0" x2=".85" y2="1">
       <stop stop-color="#eeeeee"/>
       <stop offset=".22" stop-color="#494949"/>
@@ -32,10 +37,11 @@
       <feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="2" stitchTiles="stitch"/>
       <feColorMatrix type="saturate" values="0"/>
       <feComponentTransfer>
-        <feFuncA type="table" tableValues="0 .12"/>
+        <feFuncA type="table" tableValues="0 .2"/>
       </feComponentTransfer>
     </filter>
     <clipPath id="frame"><rect width="1200" height="320"/></clipPath>
+    <clipPath id="glassFrame"><rect x="96" y="76" width="650" height="168" rx="12"/></clipPath>
   </defs>
 
   <g clip-path="url(#frame)">
@@ -46,6 +52,16 @@
       <path d="M760 34h388M760 286h388"/>
       <path d="M80 52v216M80 52h74M80 268h74"/>
     </g>
+
+    <g clip-path="url(#glassFrame)">
+      <rect x="96" y="76" width="650" height="168" rx="12" fill="url(#glass)"/>
+      <path d="M584 65h68l-82 190h-68z" fill="#fff" opacity=".045">
+        <animateTransform attributeName="transform" type="translate" values="-115 0;115 0;-115 0" dur="24s" repeatCount="indefinite"/>
+      </path>
+      <path d="M110 88h622" stroke="#fff" stroke-opacity=".22" stroke-width=".8"/>
+      <path d="M110 231h622" stroke="#fff" stroke-opacity=".09" stroke-width=".8"/>
+    </g>
+    <rect x="96.5" y="76.5" width="649" height="167" rx="12" fill="none" stroke="#fff" stroke-opacity=".19"/>
 
     <g opacity=".48">
       <path d="M797 -35C884 35 779 93 876 157S1002 265 918 355" fill="none" stroke="url(#silk)" stroke-width="86">
@@ -80,13 +96,13 @@
       <circle cx="1094" cy="195" r="1.8"/>
     </g>
 
-    <g transform="translate(142 142)">
-      <text fill="#ededed" font-family="Bodoni 72, Didot, 'Times New Roman', serif" font-size="49" font-weight="400" letter-spacing="9">SAINT CRU</text>
-      <path d="M2 29h48" stroke="#aaa" stroke-width=".7"/>
-      <text y="56" fill="#bababa" font-family="Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="300" letter-spacing="2.1">AI systems · autonomous agents · automation infrastructure</text>
+    <g transform="translate(140 145)">
+      <text fill="#f4f4f4" font-family="Bodoni 72, Didot, 'Times New Roman', serif" font-size="55" font-weight="400" letter-spacing="8">SAINT CRU</text>
+      <path d="M2 27h52" stroke="#ccc" stroke-width=".8"/>
+      <text y="59" fill="#e0e0e0" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" letter-spacing="1.2">AI systems · autonomous agents · automation infrastructure</text>
     </g>
 
     <rect width="1200" height="320" fill="url(#vignette)"/>
-    <rect width="1200" height="320" filter="url(#grain)" opacity=".22"/>
+    <rect width="1200" height="320" filter="url(#grain)" opacity=".28"/>
   </g>
 </svg>
