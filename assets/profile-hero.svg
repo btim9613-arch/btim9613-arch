@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Saint Cru - Independent Developer</title>
+  <desc id="desc">Animated cyberpunk profile banner for independent developer Saint Cru</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080b16"/>
+      <stop offset="0.52" stop-color="#11162b"/>
+      <stop offset="1" stop-color="#06131b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="48%" r="38%">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity=".24"/>
+      <stop offset=".55" stop-color="#7c3aed" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#080b16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="text" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".68" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <filter id="cyanGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#65d9ff" stroke-opacity=".055"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="318" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow)"/>
+
+    <g fill="none" stroke="#22d3ee" stroke-opacity=".22">
+      <circle cx="956" cy="160" r="98"/>
+      <circle cx="956" cy="160" r="128" stroke-dasharray="3 10"/>
+      <circle cx="956" cy="160" r="64" stroke-dasharray="18 8"/>
+    </g>
+    <g fill="#22d3ee" filter="url(#cyanGlow)">
+      <circle cx="956" cy="62" r="5">
+        <animateTransform attributeName="transform" type="rotate" from="0 956 160" to="360 956 160" dur="8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="956" cy="96" r="3">
+        <animateTransform attributeName="transform" type="rotate" from="180 956 160" to="-180 956 160" dur="12s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g transform="translate(956 160)">
+      <polygon points="0,-58 50,-29 50,29 0,58 -50,29 -50,-29" fill="#111827" stroke="#67e8f9" stroke-opacity=".7"/>
+      <polygon points="0,-39 34,-20 34,20 0,39 -34,20 -34,-20" fill="none" stroke="#a78bfa" stroke-opacity=".8" stroke-dasharray="8 6">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="14s" repeatCount="indefinite"/>
+      </polygon>
+      <path d="M-24 0H24M0-24V24" stroke="#67e8f9" stroke-opacity=".25"/>
+      <circle r="9" fill="#67e8f9" filter="url(#cyanGlow)">
+        <animate attributeName="opacity" values=".45;1;.45" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <g transform="translate(74 76)">
+      <text fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="5" opacity=".9">INDEPENDENT DEVELOPER</text>
+      <text y="82" fill="url(#text)" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">SAINT CRU</text>
+      <g transform="translate(2 112)">
+        <rect width="536" height="38" rx="19" fill="#111827" fill-opacity=".72" stroke="#67e8f9" stroke-opacity=".24"/>
+        <circle cx="22" cy="19" r="5" fill="#34d399"/>
+        <text x="38" y="25" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">AI SYSTEMS / AGENTS / AUTOMATION</text>
+      </g>
+    </g>
+
+    <rect x="0" y="-60" width="1200" height="48" fill="#67e8f9" fill-opacity=".035">
+      <animate attributeName="y" values="-60;330;-60" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="24" fill="none" stroke="#67e8f9" stroke-opacity=".16"/>
+</svg>
