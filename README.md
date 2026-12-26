@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-hero.svg" alt="SAINT CRU — AI systems, autonomous agents, automation infrastructure" width="100%">
+  <img src="./assets/saint-cru-hero.svg" alt="SAINT CRU — AI systems, autonomous agents, automation infrastructure" width="100%">
 </div>
 
 ## 01 / About
