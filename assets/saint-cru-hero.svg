@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">SAINT CRU</title>
+  <desc id="desc">A monochrome editorial composition with softly moving silver fabric and an abstract agent constellation.</desc>
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2=".2">
+      <stop stop-color="#171717"/>
+      <stop offset=".22" stop-color="#d5d5d5"/>
+      <stop offset=".34" stop-color="#555"/>
+      <stop offset=".51" stop-color="#f1f1f1"/>
+      <stop offset=".68" stop-color="#666"/>
+      <stop offset=".84" stop-color="#d0d0d0"/>
+      <stop offset="1" stop-color="#191919"/>
+    </linearGradient>
+    <linearGradient id="sheer" x1="0" y1="0" x2="1" y2=".15">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#fff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1">
+      <stop stop-color="#f2f2f2"/>
+      <stop offset=".23" stop-color="#4b4b4b"/>
+      <stop offset=".42" stop-color="#d9d9d9"/>
+      <stop offset=".63" stop-color="#272727"/>
+      <stop offset=".82" stop-color="#bcbcbc"/>
+      <stop offset="1" stop-color="#303030"/>
+    </linearGradient>
+    <radialGradient id="fade">
+      <stop offset=".45" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".38"/>
+    </radialGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .12"/>
+      </feComponentTransfer>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="500"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="500" fill="#080808"/>
+
+    <path d="M64 64H1136M64 436H1136" fill="none" stroke="#aaa" stroke-opacity=".22"/>
+    <path d="M64 64v16M1136 64v16M64 420v16M1136 420v16" fill="none" stroke="#aaa" stroke-opacity=".32"/>
+
+    <g fill="none" opacity=".42">
+      <path d="M800 -72C916 24 790 112 905 205S1043 365 924 544" stroke="url(#silk)" stroke-width="104">
+        <animate attributeName="d" dur="28s" repeatCount="indefinite"
+          values="M800 -72C916 24 790 112 905 205S1043 365 924 544;M824 -72C941 24 816 112 928 205S1067 365 946 544;M800 -72C916 24 790 112 905 205S1043 365 924 544"/>
+      </path>
+      <path d="M796 -68C912 28 786 116 901 209S1039 369 920 548" stroke="url(#sheer)" stroke-width="2"/>
+      <path d="M835 -66C951 30 825 118 940 211S1078 371 959 550" stroke="#eee" stroke-opacity=".3" stroke-width="1"/>
+      <path d="M772 -64C888 32 762 120 877 213S1015 373 896 552" stroke="#000" stroke-opacity=".78" stroke-width="18"/>
+    </g>
+
+    <g transform="translate(1050 258)">
+      <path d="M-74 74C-107 31-82-44-26-77C29-110 91-77 89-23C87 21 48 45 12 29C-18 16-23-19 0-37C20-53 49-42 54-20"
+        fill="none" stroke="url(#metal)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-74 74C-107 31-82-44-26-77C29-110 91-77 89-23C87 21 48 45 12 29C-18 16-23-19 0-37C20-53 49-42 54-20"
+        fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="1"/>
+      <animateTransform attributeName="transform" type="translate" values="1050 258;1050 254;1050 258" dur="22s" repeatCount="indefinite"/>
+    </g>
+
+    <g fill="none" stroke="#d8d8d8" stroke-opacity=".36" stroke-width="1">
+      <path d="M858 116l72 43 66-28 57 64 71-35"/>
+      <path d="M930 159l25 96 84-60 85 61"/>
+    </g>
+    <g fill="#e8e8e8">
+      <circle cx="858" cy="116" r="2"/>
+      <circle cx="930" cy="159" r="2.5">
+        <animate attributeName="opacity" values=".45;1;.45" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="996" cy="131" r="2"/>
+      <circle cx="1053" cy="195" r="2"/>
+      <circle cx="1124" cy="160" r="1.8"/>
+      <circle cx="955" cy="255" r="1.8"/>
+      <circle cx="1039" cy="195" r="1.8">
+        <animate attributeName="opacity" values="1;.35;1" dur="9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1124" cy="256" r="2"/>
+    </g>
+
+    <g transform="translate(92 184)">
+      <text fill="#f2f2f2" font-family="Bodoni 72, Didot, 'Times New Roman', serif" font-size="92" font-weight="400" letter-spacing="12">SAINT CRU</text>
+      <path d="M3 31h72" stroke="#ccc" stroke-width="1"/>
+      <text y="95" fill="#e2e2e2" font-family="Helvetica Neue, Arial, sans-serif" font-size="38" font-weight="400" letter-spacing=".4">AI systems · autonomous agents ·</text>
+      <text y="147" fill="#e2e2e2" font-family="Helvetica Neue, Arial, sans-serif" font-size="38" font-weight="400" letter-spacing=".4">automation infrastructure</text>
+    </g>
+
+    <rect width="1200" height="500" fill="url(#fade)"/>
+    <rect width="1200" height="500" filter="url(#grain)" opacity=".22"/>
+  </g>
+</svg>
