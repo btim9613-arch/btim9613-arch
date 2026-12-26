@@ -18,7 +18,7 @@ My work brings emerging technology into focus through practical, human-directed 
 
 | Project | Studio note |
 | --- | --- |
-| **[Muse](https://github.com/btim9613-arch/muse-mcp-chromebook)** | A personal AI agent ecosystem built with modular tools, human approval and controlled execution. |
+| **[Masion Altier](https://github.com/btim9613-arch/muse-mcp-chromebook)** | A personal AI agent ecosystem built with modular tools, human approval and controlled execution. |
 | **[SDR Connect](https://github.com/btim9613-arch/sdr-connect-demo)** | An exploration of connected services and thoughtful digital solutions. |
 
 ---
